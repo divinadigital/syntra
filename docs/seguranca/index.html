@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Segurança e LGPD no Syntra: acesso, registro, cifra e cópias</title>
+<meta name="description" content="Dados pessoais cifrados no banco, registro de quem abriu cada prontuário, permissão por função e cópia diária testada. Veja a segurança do Syntra.">
+<link rel="canonical" href="https://divinadigital.github.io/syntra/seguranca/">
+<meta name="theme-color" content="#06233c">
+<meta property="og:type" content="website"><meta property="og:site_name" content="Syntra"><meta property="og:locale" content="pt_BR">
+<meta property="og:title" content="Segurança e LGPD no Syntra: acesso, registro, cifra e cópias"><meta property="og:description" content="Dados pessoais cifrados no banco, registro de quem abriu cada prontuário, permissão por função e cópia diária testada. Veja a segurança do Syntra."><meta property="og:url" content="https://divinadigital.github.io/syntra/seguranca/"><meta property="og:image" content="https://divinadigital.github.io/syntra/compartilhar.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="Syntra, sistema de gestão para clínicas">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<link rel="preload" href="../fontes/red-hat-display-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../fontes/red-hat-text-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../site-8fb7308c.css">
+<script>document.documentElement.classList.add("js")</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Início","item":"https://divinadigital.github.io/syntra/"},{"@type":"ListItem","position":2,"name":"Segurança e LGPD","item":"https://divinadigital.github.io/syntra/seguranca/"}]}</script>
+</head>
+<body class="interna">
+<a class="pular" href="#conteudo">Ir para o conteúdo</a>
+<header class="cabeca" data-cabeca>
+<div class="caixa cabeca-linha">
+<a class="marca" href="../" aria-label="Syntra, página inicial"><svg class="simbolo marca-simbolo" viewBox="0 0 48 48" aria-hidden="true">
+<g class="s-fios" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M24 24 13 13"/><path d="M24 24 36 15"/><path d="M24 24 14 36"/><path d="M24 24 35 35"/></g>
+<g class="s-nos" fill="currentColor"><circle cx="24" cy="24" r="5.4"/><circle cx="13" cy="13" r="3.6"/><circle cx="36" cy="15" r="3.6"/><circle cx="14" cy="36" r="3.6"/><circle cx="35" cy="35" r="3.6"/></g></svg><span>Syntra</span></a>
+<nav class="menu" aria-label="Principal"><a href="../plataforma/">Plataforma</a><a href="../para-quem/">Para quem é</a><a href="../gestao/">Gestão</a><a href="../seguranca/" aria-current="page">Segurança</a><a href="../implantacao/">Implantação</a><a href="../planos/">Planos</a></nav>
+<a class="botao cheio pequeno" href="../demonstracao/"><span>Pedir demonstração</span></a>
+<button class="abre-menu" type="button" aria-expanded="false" aria-controls="gaveta"><span class="abre-traco"></span><span class="so-leitor">Menu</span></button>
+</div>
+<nav class="gaveta" id="gaveta" aria-label="Menu no celular" inert><a style="--i:0" href="../plataforma/">Plataforma</a><a style="--i:1" href="../para-quem/">Para quem é</a><a style="--i:2" href="../gestao/">Gestão</a><a style="--i:3" href="../seguranca/" aria-current="page">Segurança</a><a style="--i:4" href="../implantacao/">Implantação</a><a style="--i:5" href="../planos/">Planos</a><a style="--i:6" class="botao cheio" href="../demonstracao/"><span>Pedir demonstração</span></a></nav>
+</header>
+<main id="conteudo">
+<section class="topo escuro ">
+<div class="caixa topo-grade com-lado">
+<div class="topo-texto"><h1>Quem abriu, quando abriu e o que mudou.</h1><p class="chapeu">Prontuário é dado sensível. No Syntra, leitura e gravação deixam registro, e ninguém consegue editar esse registro.</p></div>
+<div class="topo-lado"><div data-cena style="width:100%"><div class="peca " role="img" aria-label="Registro de quem abriu e alterou prontuários"><div class="peca-topo"><strong>Registro de acessos</strong><span>Hoje</span></div><div class="peca-corpo"><ul class="fila"><li class="k entra" style="--a:0.04"><span class="num">08:41</span><b>Dra. Marina Telles<small>Liberou o laudo de Helena Prado</small></b><em class="k salta selo certo" style="--a:0.16">Gravação</em></li><li class="k entra" style="--a:0.24"><span class="num">08:44</span><b>Recepção 2<small>Abriu a ficha de Helena Prado</small></b><em class="k salta selo " style="--a:0.36">Leitura</em></li><li class="k entra" style="--a:0.44"><span class="num">09:03</span><b>Faturamento<small>Fechou a guia de Helena Prado</small></b><em class="k salta selo certo" style="--a:0.56">Gravação</em></li><li class="k entra" style="--a:0.64"><span class="num">09:10</span><b>Médico visitante<small>Tentou abrir o laudo de outro médico</small></b><em class="k salta selo erro" style="--a:0.7600000000000001">Negado</em></li></ul></div></div></div></div>
+</div>
+</section>
+<section class="secao"><div class="caixa dupla torta"><h2>Cada pessoa vê o que a função permite.</h2><ul class="lista">
+<li><strong>Permissão por função e por ação.</strong> A recepção marca e recebe, e o faturamento fecha guias sem abrir a evolução.</li>
+<li><strong>Médico restrito aos próprios pacientes,</strong> quando a clínica quiser assim.</li>
+<li><strong>Bloqueio depois de cinco senhas erradas</strong> e saída automática com 30 minutos parado.</li>
+<li><strong>Segunda etapa no acesso.</strong> Cada pessoa liga na própria conta, com o aplicativo de códigos do celular.</li>
+<li><strong>PIN em ações delicadas,</strong> como dupla checagem e liberação.</li>
+<li><strong>Acesso encerrado na hora</strong> quando alguém sai da equipe.</li></ul></div></section>
+<section class="secao nevoa"><div class="caixa dupla torta"><h2>Os dados pessoais ficam cifrados no banco.</h2><div class="lado"><p>CPF, telefone, endereço, carteirinha do convênio, alergias e respostas da anamnese são gravados cifrados, e a chave fica fora do banco. Com o servidor na clínica, quem guarda a chave é a clínica. Na nuvem, ela fica no servidor que hospeda o sistema. O próprio banco separa uma clínica da outra: uma consulta fora da permissão volta vazia.</p><p>A inteligência artificial que sugere texto vem desligada. Se a clínica quiser usar, escolhe entre um modelo no próprio servidor e um serviço externo, que recebe o texto sem nome, documento nem contato. O médico revisa e assina, e o uso fica registrado.</p></div></div></section>
+<section class="secao"><div class="caixa dupla torta"><h2>Cópia todo dia, com volta testada.</h2><ul class="lista"><li><strong>Uma cópia no servidor e outra fora dele,</strong> com restauração ensaiada.</li><li><strong>Verificação de saúde a cada cinco minutos,</strong> com aviso quando algo para.</li><li><strong>Atualização só com autorização da clínica,</strong> cópia antes e caminho de volta.</li><li><strong>Saída livre.</strong> Se o contrato acabar, a clínica leva o banco em formato aberto, com fotos e arquivos.</li></ul></div></section>
+<section class="secao nevoa"><div class="caixa"><div class="abre"><h2>O que a lei pede e onde está.</h2><p>O sistema cobre a parte dele. A conformidade depende também dos processos da clínica.</p></div><div class="quadro-rola" tabindex="0" role="region" aria-label="Exigências da lei e recursos do Syntra"><table><thead><tr><th>Exigência</th><th>No Syntra</th></tr></thead><tbody>
+<tr><td>LGPD, art. 37: registro das operações com dados</td><td>Registro de leitura e de gravação, com pessoa, hora e computador</td></tr>
+<tr><td>LGPD, art. 46: medidas de segurança</td><td>Cifra, permissão por ação, segunda etapa e bloqueio por tentativas</td></tr>
+<tr><td>LGPD, art. 11: dados sensíveis de saúde</td><td>Termos assinados no tablet e guardados na ficha</td></tr>
+<tr><td>Lei 13.787: guarda do prontuário por 20 anos</td><td>Evolução assinada e versão de laudo não se apagam, e a cópia diária vai para fora do servidor</td></tr>
+<tr><td>RDC 6/2013: reprocessamento de endoscópios</td><td>Aparelho ligado ao paciente e ao ciclo, com dupla checagem</td></tr></tbody></table></div></div></section>
+<section class="final escuro" data-cena="final">
+<canvas class="rede" data-rede="final" aria-hidden="true"></canvas>
+<div class="caixa final-texto">
+<h2>Traga as perguntas do seu jurídico.</h2>
+<p>Mostramos o registro de acessos, as permissões e a cópia de segurança funcionando.</p>
+<div class="acoes"><a class="botao zap" href="https://wa.me/5548996225170?text=Ol%C3%A1!%20Quero%20entender%20a%20seguran%C3%A7a%20e%20a%20LGPD%20no%20Syntra." target="_blank" rel="noopener" ><svg class="ico" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg><span>Chamar no WhatsApp</span></a><a class="botao vazado" href="../planos/#montar"  ><span>Montar minha assinatura</span></a></div>
+</div>
+</section>
+</main>
+<footer class="rodape escuro">
+<div class="caixa rodape-grade">
+<div class="rodape-marca"><a class="marca" href="../"><svg class="simbolo marca-simbolo" viewBox="0 0 48 48" aria-hidden="true">
+<g class="s-fios" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M24 24 13 13"/><path d="M24 24 36 15"/><path d="M24 24 14 36"/><path d="M24 24 35 35"/></g>
+<g class="s-nos" fill="currentColor"><circle cx="24" cy="24" r="5.4"/><circle cx="13" cy="13" r="3.6"/><circle cx="36" cy="15" r="3.6"/><circle cx="14" cy="36" r="3.6"/><circle cx="35" cy="35" r="3.6"/></g></svg><span>Syntra</span></a>
+<p>Sistema de gestão para clínicas.</p>
+<a class="rodape-fone" href="https://wa.me/5548996225170?text=Ol%C3%A1!%20Quero%20falar%20sobre%20o%20Syntra." target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>(48) 99622-5170</a></div>
+<nav aria-label="O sistema"><h2>O sistema</h2><a href="../plataforma/">Plataforma</a><a href="../gestao/">Gestão</a><a href="../integracoes/">Integrações</a><a href="../seguranca/">Segurança e LGPD</a></nav><nav aria-label="Para quem é"><h2>Para quem é</h2><a href="../para-quem/consultorios/">Consultórios</a><a href="../para-quem/exames-de-imagem/">Imagem e endoscopia</a><a href="../para-quem/estetica/">Estética</a><a href="../para-quem/hospital-dia/">Hospital-dia</a></nav><nav aria-label="Contratar"><h2>Contratar</h2><a href="../planos/">Planos</a><a href="../implantacao/">Implantação e migração</a><a href="../demonstracao/">Pedir demonstração</a></nav><nav aria-label="Antes de decidir"><h2>Antes de decidir</h2><a href="../como-escolher/">Como escolher um sistema</a><a href="../perguntas/">Perguntas frequentes</a><a href="../privacidade/">Privacidade</a></nav>
+</div>
+<div class="caixa rodape-fim"><p>Telas do sistema com pacientes, profissionais e valores fictícios. Fotos de ambientes são ilustrativas.</p></div>
+</footer>
+<div class="barra-celular" data-barra inert><a class="botao zap" href="https://wa.me/5548996225170?text=Ol%C3%A1!%20Quero%20entender%20a%20seguran%C3%A7a%20e%20a%20LGPD%20no%20Syntra." target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg><span>Pedir demonstração</span></a></div>
+<script type="module" src="../js/site-RUD6BOS2.js"></script>
+</body>
+</html>

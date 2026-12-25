@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://divinadigital.github.io/syntra/sitemap.xml
