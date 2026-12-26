@@ -24,8 +24,9 @@ const PROBLEMAS = [
 
 export const TELAS = [
   ["bi", "Painel de 12 meses", "Relatórios e BI com receita, despesa e atendimentos de 12 meses", "Clique em um mês do gráfico e os indicadores mudam junto."],
-  ["agenda", "Agenda", "Agenda do dia com quatro profissionais lado a lado", "A linha vermelha é a hora de agora. Cada cor diz em que etapa o paciente está."],
+  ["agenda", "Agenda", "Agenda do dia com três profissionais lado a lado", "A linha vermelha é a hora de agora. Cada cor diz em que etapa o paciente está."],
   ["recepcao", "Recepção", "Recepção com pacientes separados por etapa", "Cada coluna é uma etapa, e o cartão leva guia, pagamento e termo."],
+  ["consultorio", "Consultório", "Fila do médico com quem está em atendimento, quem espera e quem ainda vai chegar", "O paciente em atendimento fica no alto. Um clique em Atender abre o prontuário de quem espera."],
   ["laudos", "Laudos", "Lista de laudos com situação de cada exame", "O médico abre, escreve, revisa e libera na mesma tela."],
   ["cirurgico", "Centro cirúrgico", "Mapa do centro cirúrgico com três salas", "O mapa compara o horário previsto com o tempo real de sala."],
 ];
