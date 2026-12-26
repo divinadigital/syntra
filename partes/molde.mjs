@@ -4,6 +4,8 @@ import { ico } from "./icones.mjs";
 export const SITE_URL = "https://divinadigital.github.io/syntra/";
 export const FONE = "5548996225170";
 export const FONE_TEXTO = "(48) 99622-5170";
+/** Entrada de quem já é cliente: a tela de login do sistema. */
+export const ENTRAR = "https://app.syntrabrasil.tech/login";
 export const zap = (texto) => `https://wa.me/${FONE}?text=${encodeURIComponent(texto)}`;
 export const esc = (s) => String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/"/g, "&quot;");
 
@@ -89,10 +91,11 @@ ${dados.map((d) => `<script type="application/ld+json">${JSON.stringify(d).repla
   <div class="caixa cabeca-linha">
     <a class="marca" href="${b}" aria-label="Syntra, página inicial">${simbolo("marca-simbolo")}<span>Syntra</span></a>
     <nav class="menu" aria-label="Principal">${MENU.map(([r, t]) => `<a href="${b}${r}/"${atual(r)}>${t}</a>`).join("")}</nav>
+    <a class="entrar" href="${ENTRAR}">Entrar</a>
     <a class="botao cheio pequeno" href="${b}demonstracao/"><span>Pedir demonstração</span></a>
     <button class="abre-menu" type="button" aria-expanded="false" aria-controls="gaveta"><span class="abre-traco"></span><span class="so-leitor">Menu</span></button>
   </div>
-  <nav class="gaveta" id="gaveta" aria-label="Menu no celular" inert>${MENU.map(([r, t], i) => `<a style="--i:${i}" href="${b}${r}/"${atual(r)}>${t}</a>`).join("")}<a style="--i:6" class="botao cheio" href="${b}demonstracao/"><span>Pedir demonstração</span></a></nav>
+  <nav class="gaveta" id="gaveta" aria-label="Menu no celular" inert>${MENU.map(([r, t], i) => `<a style="--i:${i}" href="${b}${r}/"${atual(r)}>${t}</a>`).join("")}<a style="--i:6" class="botao cheio" href="${b}demonstracao/"><span>Pedir demonstração</span></a><a style="--i:7" class="entrar" href="${ENTRAR}">Já sou cliente: entrar no sistema</a></nav>
 </header>
 <main id="conteudo">
 ${corpo}
@@ -101,7 +104,8 @@ ${corpo}
   <div class="caixa rodape-grade">
     <div class="rodape-marca"><a class="marca" href="${b}">${simbolo("marca-simbolo")}<span>Syntra</span></a>
       <p>Sistema de gestão para clínicas.</p>
-      <a class="rodape-fone" href="${zap("Olá! Quero falar sobre o Syntra.")}" target="_blank" rel="noopener">${ico("zap")}${FONE_TEXTO}</a></div>
+      <a class="rodape-fone" href="${zap("Olá! Quero falar sobre o Syntra.")}" target="_blank" rel="noopener">${ico("zap")}${FONE_TEXTO}</a>
+      <a class="rodape-entrar" href="${ENTRAR}">Já sou cliente: entrar no sistema</a></div>
     ${RODAPE.map(([t, l]) => `<nav aria-label="${t}"><h2>${t}</h2>${l.map(([r, n]) => `<a href="${b}${r}/">${n}</a>`).join("")}</nav>`).join("")}
   </div>
   <div class="caixa rodape-fim"><p>Telas do sistema com pacientes, profissionais e valores fictícios. Fotos de ambientes são ilustrativas.</p></div>
